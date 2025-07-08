@@ -1,7 +1,8 @@
 Welcome to the ShoKitahara wiki!
 
 ```mermaid
-class ClassA {}
-
-class ClassB extends ClassA {}
+classDiagram
+class ClassA
+class ClassB
+ClassB --|> ClassA
 ```
